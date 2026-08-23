@@ -8,47 +8,45 @@ The dashboard provides insights into food delivery business performance, includi
 
 ## Dashboard Preview
 
-The complete dashboard preview is available in the `Screenshots` folder.
-
-[View Dashboard Preview](Screenshots/Food_Delivery_Dashboard.pdf)
+[📊 View Full Food Delivery Dashboard — PDF](Food_Delivery_Dashboard.pdf)
 
 ## Key KPIs
 
 The dashboard tracks important business performance indicators such as:
 
-- Total Revenue
-- Total Orders
-- Average Order Value
-- Average Delivery Time
-- Average Rating
-- Total Customers
-- Repeat Customers
-- Repeat Customer Percentage
-- Late Orders
-- Late Delivery Percentage
-- Cancelled Orders
+* Total Revenue
+* Total Orders
+* Average Order Value
+* Average Delivery Time
+* Average Rating
+* Total Customers
+* Repeat Customers
+* Repeat Customer Percentage
+* Late Orders
+* Late Delivery Percentage
+* Cancelled Orders
 
 ## Key Analysis
 
 The dashboard provides analysis across:
 
-- Order Status
-- City-wise Revenue
-- Top Restaurants
-- Revenue Trend
-- Order Trend
-- New vs Repeat Customers
-- Orders by Customer Type
-- Restaurant Performance
-- Cuisine Performance
-- Average Rating by Cuisine
-- Orders by Cuisine
-- Cost Bucket vs Orders
-- Restaurant Rating Analysis
-- City-wise Delivery Time
-- Delivery Status
-- Order Timing Analysis
-- Restaurant-level Performance
+* Order Status
+* City-wise Revenue
+* Top Restaurants
+* Revenue Trend
+* Order Trend
+* New vs Repeat Customers
+* Orders by Customer Type
+* Restaurant Performance
+* Cuisine Performance
+* Average Rating by Cuisine
+* Orders by Cuisine
+* Cost Bucket vs Orders
+* Restaurant Rating Analysis
+* City-wise Delivery Time
+* Delivery Status
+* Order Timing Analysis
+* Restaurant-level Performance
 
 ## Dashboard Pages
 
@@ -82,43 +80,42 @@ Provides detailed performance information for an individual restaurant, includin
 
 The dashboard includes interactive elements that allow users to analyze the data based on different dimensions such as:
 
-- City
-- Year
-- Customer Type
-- Restaurant
-- Cuisine
-- Delivery Status
-- Order-related attributes
+* City
+* Year
+* Customer Type
+* Restaurant
+* Cuisine
+* Delivery Status
+* Order-related attributes
 
 ## Tools Used
 
-- Microsoft Power BI
-- Power Query
-- DAX
-- Data Modeling
-- Interactive Visualizations
-- Slicers
-- KPI Cards
-- Charts and Tables
+* Microsoft Power BI
+* Power Query
+* DAX
+* Data Modeling
+* Interactive Visualizations
+* Slicers
+* KPI Cards
+* Charts and Tables
 
 ## Key Business Areas
 
 The dashboard focuses on:
 
-- Revenue Performance
-- Order Performance
-- Customer Retention
-- Restaurant Performance
-- Cuisine Performance
-- Delivery Operations
-- Order Trends
-- Customer Behavior
+* Revenue Performance
+* Order Performance
+* Customer Retention
+* Restaurant Performance
+* Cuisine Performance
+* Delivery Operations
+* Order Trends
+* Customer Behavior
 
 ## Project Objective
 
 The objective of this project is to transform food delivery data into an interactive business intelligence dashboard that helps users understand revenue performance, customer behavior, restaurant performance, and delivery operations.
 
-
-Author
+## Author
 
 Maviya Khan
